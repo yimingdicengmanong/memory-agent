@@ -1,5 +1,7 @@
 # 🧠 Memory Agent（带长期记忆 + 评测 + 人工介入的个人助理）
 
+![CI](https://github.com/yimingdicengmanong/memory-agent/actions/workflows/ci.yml/badge.svg)
+
 基于 **LangGraph + 长期记忆 + 人工介入 + 评测** 的个人助理 Agent，对标大厂 JD 高频要求的
 「Memory、Human-in-the-loop、Evaluation、Observability」四大能力。
 
