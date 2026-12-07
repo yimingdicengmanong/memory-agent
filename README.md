@@ -30,6 +30,8 @@
    是否保存？(y/n)
 ```
 
+![运行演示](assets/demo.png)
+
 ## 🏗️ 架构
 
 ```mermaid
